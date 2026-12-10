@@ -104,4 +104,4 @@ Accessed May 31, 2023.
 
 ## Research Background
 
-Graduation research conducted at Ritsumeikan University, e-Society Lab (September 2022 – March 2024).
+Graduation research conducted at Ritsumeikan University, e-Society Lab (September 2022 – February 2024).
